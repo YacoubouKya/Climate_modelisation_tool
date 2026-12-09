@@ -1,0 +1,3 @@
+Modèle,AUC ROC (test 2024),AUC PR (test 2024)
+Régression logistique,0.9455,0.6953
+Forêt aléatoire,0.9355,0.6447
